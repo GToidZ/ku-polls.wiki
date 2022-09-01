@@ -10,3 +10,7 @@
 6. Each poll must have a publication date _(start date)_, and a poll will be visible after the publication date.
 7. Administrators can create, modify and delete polls' questions, choices and closing date _(end date)_.
 8. Once a poll is created, the publication date cannot be changed.
+
+## Above and Beyond (Ambitious)
+<!-- Further improve the project -->
+1. Dockerize or containerize the project, making administrators able to setup and run the server on any Docker-supported machine.
