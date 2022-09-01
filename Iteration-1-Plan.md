@@ -5,7 +5,7 @@ Create a working web application and a basic backend with Django for KU Polls. I
 1. A homepage where available polls are catalogued and displayed to users.
    * To reduce users' page load times, it is encouraged to make the web application a single-page site.
 2. Users can choose a poll from the homepage then, select their choice and submit their vote.
-3. Users can see the result of a poll when that poll ended.
+3. Users can see the results of a poll.
 4. Each poll can be set a publication date and they will be not visible until the specified date.
 5. Only application administrators can create, edit and delete polls.
 6. Polls and their properties are saved to the database.
