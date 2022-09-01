@@ -4,6 +4,7 @@ This is a wiki containing documentation for this KU Polls repository.
 ## Documents
 * [[Vision Statement]]
 * [[Requirements]]
+* [[Development Plan]]
 
 ## Iteration Plans
 * [[Iteration 1 Plan]]
