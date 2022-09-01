@@ -1,5 +1,7 @@
-* Documents
+Documents
   * [[Vision Statement]]
   * [[Requirements]]
-* Iteration Plans
+  * [[Development Plan]]
+
+Iteration Plans
   * [[Iteration 1 Plan]]
