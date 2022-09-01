@@ -13,7 +13,7 @@ The application development takes 3 weeks. Implementation of application splits 
 |3||
 <!-- TODO: Add two more iterations -->
 
-# Weekly Timeframe
+## Weekly Timeframe (if possible)
 ||Day 1|Day 2|Day 3|Day 4|Day 5|Day 6|Day 7|
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Implementation|x|x|x|x||||
