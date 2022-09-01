@@ -12,11 +12,14 @@ Create a working web application and a basic backend with Django for KU Polls. I
 7. The application has a clean user interface and smooth user experience.
 
 # Milestone
-* Project planning - plans for project should be clear and concise, change of plans must be avoided after this iteration.
-* Application development - develop a web application with Django.
-* UI/UX design - design UI/UX for a web application and implement into the project.
-* Code review - review, fix and document project's source code respecting style guides and standards.
-* Iteration 1 - completing iteration one with deployable application.
+1. Project planning - plans for project should be clear and concise, change of plans must be avoided after this iteration.
+2. Application development - develop a web application with Django.
+   1. The page should display every polls that is currently running.
+   2. Users should be able to cast their vote and the count is correctly recorded. (Database implementation)
+   3. Administrators should be able to create, edit and delete polls. (Admin implementation)
+3. UI/UX design - design UI/UX for a web application and implement into the project.
+4. Code review - review, fix and document project's source code respecting style guides and standards.
+5. Iteration 1 - completing iteration one with deployable application.
 
 # Acceptance Criteria
 1. The homepage displays all the polls correctly respecting their publication dates.
