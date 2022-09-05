@@ -30,4 +30,23 @@ Create a working web application and a basic backend with Django for KU Polls. I
 6. Everything works (deployable) on the `iteration1` branch and must be merged into master.
 
 # Retrospective
-_To be added._
+## What went right?
+The first iteration was successfully implemented with all the requirements that are functionalities.
+
+The data reading/writing from-and-to database worked fine.
+
+Everything works on deploy.
+
+## What went wrong?
+This first iteration was on a limited timeframe (developer's fault for starting the work late), the idea of a single page application cannot be applied in the current state and expects consideration.
+
+User interface is clean but it's too minimal; has little detail. User experience is decent but not great overall (can be better if single page).
+
+## What has been learned?
+Django as a web framework provides a powerful tooling for templating views and generic views are useful in some cases. It is better to tend to learn more about them.
+
+## How to improve in next iteration?
+* Start work earlier!
+* Study on how to revise the app into a Single Page App (SPA).
+* Study CSS or use CSS-based frontend toolkits (Bootstrap, Tailwind etc.)
+* Learn more about templating system and generic views.
