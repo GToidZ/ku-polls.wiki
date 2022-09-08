@@ -8,3 +8,4 @@ This is a wiki containing documentation for this KU Polls repository.
 
 ## Iteration Plans
 * [[Iteration 1 Plan]]
+* [[Iteration 2 Plan]]
