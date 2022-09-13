@@ -42,7 +42,9 @@ This second iteration required some test suites to be modified, which is not ide
 
 Most of the time wasn't spent on backend but, actually making an HTML template that works. Currently, the HTML for Details view is a mess and required another HTML file which has a lot of CSS manipulation. If I can use other templating engine like Jinja2, that would save much lines of HTML (using `{% macro ... %}`).
 
-Static files are not served with `localhost` but with `127.0.0.1`, which is weird. It may be the cause of not setting up `STATIC_FILES` path in `urls.py` explicitly. I need to try fixing on next iteration.
+~~Static files are not served with `localhost` but with `127.0.0.1`, which is weird. It may be the cause of not setting up `STATIC_FILES` path in `urls.py` explicitly. I need to try fixing on next iteration.~~ 
+
+_Edit: I might be freaking out, but it somehow fixes itself? Anyways, this might happen again sometime, so I'm not going to delete this until I'm sure it won't be bugged out again._
 
 ## What has been learned?
 Django filters are a great way to manipulate variables that gets passed from HTTP request and Django's objects, you can also create them yourselves! (Check `polls/templatetags`)
