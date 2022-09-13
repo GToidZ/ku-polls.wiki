@@ -15,15 +15,15 @@ The application development takes 3 weeks. Implementation of application splits 
 | |Navigation: user can go directly to poll results page from the polls index.|
 | |If user enters URL of a poll not yet published then redirect him to polls list page.|
 | |Separate sensitive configuration data from code.|
-| |Automate running of unit tests.|
-| |Add code coverage to measure how well unit tests cover our code.|
-| |Improve formatting of poll detail and poll results page. Layout things in columns.|
+| |Improve formatting of poll detail and poll results page.|
 |3|User must authenticate (login) in order to vote.|
 | |Unauthenticated users cannot vote, and poll detail page has a link to login page.|
 | |Each user has only one vote per poll question.|
 | |A user can change his previous vote while a poll is open.|
 | |Provide instructions for installing and running application.|
 | |Provide sample data for polls, and instructions how to import it.|
+| |Automate running of unit tests.|
+| |Add code coverage to measure how well unit tests cover our code.|
 
 
 <!-- TODO: Add two more iterations -->
