@@ -53,6 +53,8 @@ Django has `{% include ... %}` tag that allows us to include a partial HTML snip
 
 Django's templating is great, but has a flaw, is not being able to have another tag inside another tag syntax. Though, we can make a workaround with tags like: `{% with ... %}`, `{% include ... %}` etc. (We can also create our own tag if they don't have what we want.)
 
+Unittest's mock patching is now my favorite testing tool.
+
 ## How to improve in next iteration?
 * Issues are too broad, they should be more specific on each tasks.
 * Propose Jinja2 as templating engine rather than Django's. (unlikely)
