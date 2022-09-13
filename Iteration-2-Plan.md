@@ -1,5 +1,5 @@
 # Goal
-Add functionalities to KU Polls, exclude sensitive configuration from the repository, further improve the look and experience of the application and automate tests using Continuous Integration.
+Add functionalities to KU Polls, exclude sensitive configuration from the repository, further improve the look and experience of the application and automate _tests using Continuous Integration_ (maybe in future iteration).
 
 # Features
 1. A poll needs an end date or closing date, such that polls cannot be voted anymore after the date.
