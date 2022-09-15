@@ -8,7 +8,7 @@ Add user authentication to KU Polls and change the app model from "anyone can vo
 4. A user can change their vote by selecting a new choice.
 5. A user can change their vote only within a poll's timeframe.
 6. When a user, revisit their answered polls, they see a selected radio button on the choice they have voted for, indicating their latest answer.
-7. Administrators can create, edit, delete user credentials.
+7. Administrators can create, edit and delete user credentials.
 
 # Milestone
 1. Application development - develop a web application with Django.
