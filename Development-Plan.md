@@ -21,7 +21,7 @@ The application development takes 3 weeks. Implementation of application splits 
 | |Each user has only one vote per poll question.|
 | |A user can change his previous vote while a poll is open.|
 | |Provide instructions for installing and running application.|
-| |Provide sample data for polls, and instructions how to import it.|
+|...|Provide sample data for polls, and instructions how to import it.|
 | |Automate running of unit tests.|
 | |Add code coverage to measure how well unit tests cover our code.|
 
