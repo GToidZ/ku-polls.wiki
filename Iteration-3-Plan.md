@@ -27,4 +27,25 @@ Add user authentication to KU Polls and change the app model from "anyone can vo
 5. Everything works (deployable) on the `iteration3` branch and must be merged into master.
 
 # Retrospective
-*To be added*
+## What went right?
+The third iteration was successfully implemented with all the requirements that are functionalities.
+
+The migration of models with new attributes went fine and database reading/writing works perfectly. Additionally, I have no problem when deleting fields, which is great.
+
+User authentication works out-of-box, saving time and doesn't require tests on User model.
+
+Voting now requires user authentication and each user has only one vote per poll, works as intended.
+
+Web interface is more interactive with user, such as providing feedback on hovering some elements.
+
+Everything works on development deploy.
+
+## What went wrong?
+The website has an unintended bug that I cannot find a workaround yet, when a user edits their vote without authentication, it redirects to login, once logged in, it won't check on the radio button. Maybe, it's due to requesting to vote view?
+
+Not everything should work on production yet. (Especially, static files.)
+
+## When has been learned?
+* Django's User saves time for coding and testing.
+* I think I got hang of ForeignKey and relationship fields in databases.
+* I took advantage of using filters to lookup in the database more efficiently.
