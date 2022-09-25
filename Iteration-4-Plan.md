@@ -21,4 +21,15 @@ Prepare instructions for administrators to install this web application and prov
 6. Everything works (deployable) on the `iteration4` branch and must be merged into master.
 
 # Retrospective
-*To be added.*
+## What went right?
+The application installation will not be tedious for a user at all since the repository includes installation scripts for major OSes.
+
+Users can create their own data fixtures as this is what the author intended.
+
+## What went wrong?
+The author does not actually have a Mac, and installation with Mac can potentially fail.
+
+This does not work with minor distros of Linux such as Alpine, Gentoo etc.
+
+## What has been learned?
+I got to spend time learning about syntax for shell language and Powershell; it was a tedious process. Nonetheless, the scripts were satisfying to use.
